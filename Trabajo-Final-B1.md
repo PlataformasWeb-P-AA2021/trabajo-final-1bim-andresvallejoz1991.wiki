@@ -37,3 +37,36 @@ Realizamos los mismos pasos que en el archivo anterior, adicional necesitamos ex
 Una vez ejecutado este archivo ya podemos proceder a realizar las consultas.
 
 ### Consulta1.py 
+Aquí se generan estas consultas:
+
+-Todos los establecimientos de la provincia de Loja.
+
+-Todos los establecimientos del cantón de Loja.
+
+### Consulta2.py
+Aquí se generan estas consultas:
+
+- Las parroquias que tienen establecimientos únicamente en la jornada Nocturna
+
+- Los cantones que tiene establecimientos como número de estudiantes tales como: 448, 450, 451, 454, 458, 459
+
+### consulta3.py
+Aquí se generan estas consultas:
+
+- Los cantones que tiene establecimientos con 0 número de profesores.
+
+- Los establecimientos que pertenecen a la parroquia Catacocha con estudiantes mayores o iguales a 21.
+
+### consulta4.py
+Aquí se generan estas consultas:
+
+- Los establecimientos ordenados por número de estudiantes; que tengan más de 100 profesores.
+
+- Los establecimientos ordenados por número de profesores; que tengan más de 100 profesores.
+
+### consulta5.py
+Aquí se generan estas consultas:
+
+- Los establecimientos ordenados por nombre de parroquia que tengan más de 20 profesores y la cadena "Permanente" en tipo de educación.
+
+- Todos los establecimientos ordenados por sostenimiento y tengan código de distrito 11D02.
