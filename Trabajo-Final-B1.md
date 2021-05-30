@@ -1,6 +1,8 @@
 ## Aquí se detalla la elaboración  del Trabajo Final del B1
 El trabajo consiste en elaborar, ingresar y realizar consultas a una base datos partiendo con la información de un archivo.csv llamado 
 Listado-Instituciones-Educativas que se encuentra en la carpeta data, del cual se identificaron 4 entidades que se encuentran en el archivo endidades.txt y sus respectivos atributos se encuentran en el archivo atributos.txt, estos serán una referencia para la generación de tablas en la base de datos.
+
+Para ir comprobando la base debemos tener instalado el [SQLite(DB Browser)](https://sqlitebrowser.org/dl/) que nos permitirá abrir nuestra base datos.
 ### configuracion.py
 Dentro de este archivo encontramos el modulo que nos permitirá crear la base de datos, aquí asignamos el nombre al archivo de la base.
 ### genera_tablas.py
@@ -8,4 +10,30 @@ En este archivo encontramos la creación de las entidades(Establecimiento, Parro
 
 Primero se asigna una llave primaria a cada tabla y posterior se asigna una llave foránea que permite relacionar las tablas, adicional se crean las relacionas para cada tabla, no se debe olvidar convertir los datos tipo objeto a String para que se puedan visualizar en las consultas.
 
-El orden de relación es el siguiente  
+El orden de relación es el siguiente:
+
+-Un establecimiento tiene características propias.
+
+-Un establecimiento pertenece a una parroquia.
+
+-Una parroquia pertenece a un cantón.
+
+-Un cantón pertenece a un provincia.  
+
+### ingresa_provincias.py
+Nota: Este el primer archivo a ejecutarse para el ingreso de datos ya que no posee llave foránea.
+
+Dentro de este archivo se obtienen todos los datos únicos de las provincias, necesitamos datos únicos ya que la llave primaria por ley no puede tener datos repetidos, de esta manera una vez que obtengamos los datos únicos se ingresaran a la tabla de provincias y nos dará el siguiente resultado en SQLite DB Browser.
+
+### ingresa_cantones.py
+Realizamos los mismos pasos que en el archivo anterior, adicional necesitamos extraer los datos de código de provincia ya que esta es la llave foránea dentro de nuestra tabla cantón, para ello también realizaremos una comparación entre la llave foránea y los códigos de provincia para crear la relaciona entre ambas tablas.
+
+### ingresa_parroquias.py
+Realizamos los mismos pasos que en el archivo anterior, adicional necesitamos extraer los datos de código de cantón ya que esta es la llave foránea dentro de nuestra tabla parroquias, para ello también realizaremos una comparación entre la llave foránea y los códigos de canton para crear la relaciona entre ambas tablas.
+
+### ingresa_establecimientos.py
+Realizamos los mismos pasos que en el archivo anterior, adicional necesitamos extraer los datos de código de parroquia ya que esta es la llave foránea dentro de nuestra tabla establecimientos, para ello también realizaremos una comparación entre la llave foránea y los códigos de parroquia para crear la relaciona entre ambas tablas.
+
+Una vez ejecutado este archivo ya podemos proceder a realizar las consultas.
+
+### Consulta1.py 
