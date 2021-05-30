@@ -4,7 +4,8 @@ Listado-Instituciones-Educativas que se encuentra en la carpeta data, del cual s
 
 Para ir comprobando la base debemos tener instalado el [SQLite(DB Browser)](https://sqlitebrowser.org/dl/) que nos permitirá abrir nuestra base datos.
 ### configuracion.py
-Dentro de este archivo encontramos el modulo que nos permitirá crear la base de datos, aquí asignamos el nombre al archivo de la base.
+Dentro de este archivo encontramos el modulo que nos permitirá crear la base de datos, aquí asignamos el nombre al archivo de la base..
+
 ### genera_tablas.py
 En este archivo encontramos la creación de las entidades(Establecimiento, Parroquia, Cantón, Provincia) junto a las tablas las cuales contienen sus respectivos atributos, se realiza la normalización de las tablas.
 
@@ -18,21 +19,28 @@ El orden de relación es el siguiente:
 
 -Una parroquia pertenece a un cantón.
 
--Un cantón pertenece a un provincia.  
+-Un cantón pertenece a un provincia.
+
+![](https://github.com/PlataformasWeb-P-AA2021/trabajo-final-1bim-andresvallejoz1991/blob/main/img/imagen1.png)  
 
 ### ingresa_provincias.py
 Nota: Este el primer archivo a ejecutarse para el ingreso de datos ya que no posee llave foránea.
 
 Dentro de este archivo se obtienen todos los datos únicos de las provincias, necesitamos datos únicos ya que la llave primaria por ley no puede tener datos repetidos, de esta manera una vez que obtengamos los datos únicos se ingresaran a la tabla de provincias y nos dará el siguiente resultado en SQLite DB Browser.
 
+![](https://github.com/PlataformasWeb-P-AA2021/trabajo-final-1bim-andresvallejoz1991/blob/main/img/imagen2.png)
 ### ingresa_cantones.py
 Realizamos los mismos pasos que en el archivo anterior, adicional necesitamos extraer los datos de código de provincia ya que esta es la llave foránea dentro de nuestra tabla cantón, para ello también realizaremos una comparación entre la llave foránea y los códigos de provincia para crear la relaciona entre ambas tablas.
 
+![](https://github.com/PlataformasWeb-P-AA2021/trabajo-final-1bim-andresvallejoz1991/blob/main/img/imagen3.png)
 ### ingresa_parroquias.py
 Realizamos los mismos pasos que en el archivo anterior, adicional necesitamos extraer los datos de código de cantón ya que esta es la llave foránea dentro de nuestra tabla parroquias, para ello también realizaremos una comparación entre la llave foránea y los códigos de canton para crear la relaciona entre ambas tablas.
 
+![](https://github.com/PlataformasWeb-P-AA2021/trabajo-final-1bim-andresvallejoz1991/blob/main/img/imagen4.png)
 ### ingresa_establecimientos.py
 Realizamos los mismos pasos que en el archivo anterior, adicional necesitamos extraer los datos de código de parroquia ya que esta es la llave foránea dentro de nuestra tabla establecimientos, para ello también realizaremos una comparación entre la llave foránea y los códigos de parroquia para crear la relaciona entre ambas tablas.
+
+![](https://github.com/PlataformasWeb-P-AA2021/trabajo-final-1bim-andresvallejoz1991/blob/main/img/imagen5.png)
 
 Una vez ejecutado este archivo ya podemos proceder a realizar las consultas.
 
